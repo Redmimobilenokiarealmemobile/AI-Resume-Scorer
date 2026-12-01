@@ -52,9 +52,9 @@ const groq = new Groq({
 // 5. SQLite Database
 // =================================
 
-const db = new Database(
-  path.join(__dirname, "resume.db")
-);
+const dbPath = process.env.DB_PATH || path.join(__dirname, "resume.db");
+
+const db = new Database(dbPath);
 
 db.pragma("journal_mode = WAL");
 
