@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import jsPDF from "jspdf";
 import "./App.css";
 
-const API_URL = "http://localhost:5000";
+const API_URL = "http://ai-resume-scorer-4pzh.onrender.com";
 
 function App() {
   const [file, setFile] = useState(null);
